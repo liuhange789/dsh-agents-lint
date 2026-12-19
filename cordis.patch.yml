@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-agents-lint
+      name: "dsh-agents-lint"

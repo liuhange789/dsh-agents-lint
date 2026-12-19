@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AGENTS Lint",
+    "description": "Lint and compact AGENTS.md / CLAUDE.md: token estimate, dead references, duplicate and vague rules, 0-100 score, safe compaction that keeps 100% of unique rules. No config, no API key."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "dsh-agents-lint",
+  "version": "0.1.0",
+  "description": "Lint and compact AGENTS.md / CLAUDE.md: token estimate, dead references, duplicate and vague rules, 0-100 score, safe compaction that keeps 100% of unique rules. No config, no API key.",
+  "keywords": ["dsh", "dsh-plugin", "agents-md", "claude-md", "lint", "prompt-engineering", "context", "developer-tools"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": { ".": "./lib/index.js", "./package.json": "./package.json" },
+  "files": ["lib", "cordis.patch.yml", "locale", "README.md", "README.zh.md", "LICENSE", "listing.json"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20" },
+  "repository": { "type": "git", "url": "git+https://github.com/liuhange789/dsh-agents-lint.git" },
+  "homepage": "https://github.com/liuhange789/dsh-agents-lint#readme",
+  "bugs": { "url": "https://github.com/liuhange789/dsh-agents-lint/issues" },
+  "publishConfig": { "access": "public", "provenance": true }
+}

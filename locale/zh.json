@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AGENTS 体检",
+    "description": "体检并压缩 AGENTS.md / CLAUDE.md：字符数、token 估算、规则条数，查 tab/空格冲突、失效文件引用、空话、重复、超 200 行，给出 0–100 分；压缩提案保证唯一规则 100% 保留，写入前 .bak 备份。"
+  }
+}

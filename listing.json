@@ -1,0 +1,19 @@
+{
+  "name": "dsh-agents-lint",
+  "displayName": { "en": "AGENTS Lint", "zh": "AGENTS 体检" },
+  "tagline": {
+    "en": "Lint and compact AGENTS.md / CLAUDE.md without losing a single rule.",
+    "zh": "体检并压缩 AGENTS.md / CLAUDE.md，一条规则都不丢"
+  },
+  "description": {
+    "en": "Parse AGENTS.md / CLAUDE.md: char count, token estimate (ASCII/4 + CJK×0.6), rule count, issues (tabs vs spaces, dead file references, vague and duplicate rules, >200 lines) and a 0–100 score. Compact proposal removes duplicates and filler while verifying 100% of unique rules are retained; writing backs up to .bak first. No config, no API key.",
+    "zh": "解析 AGENTS.md / CLAUDE.md：字符数、token 估算、规则条数，检查 tab/空格冲突、失效引用、空话、重复、超 200 行并给出 0–100 分；压缩提案去除重复和废话并核对唯一规则 100% 保留；写入前 .bak 备份。零配置、零密钥。"
+  },
+  "tags": ["dsh", "agents-md", "claude-md", "lint", "context", "prompt-engineering"],
+  "tools": ["agents_lint", "agents_compact", "agents_fix"],
+  "commands": ["agents-lint", "agents-compact"],
+  "install": "dsh plugin --profile web add dsh-agents-lint",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
