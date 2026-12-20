@@ -1,8 +1,8 @@
 {
   "name": "dsh-agents-lint",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lint and compact AGENTS.md / CLAUDE.md: token estimate, dead references, duplicate and vague rules, 0-100 score, safe compaction that keeps 100% of unique rules. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "agents-md", "claude-md", "lint", "prompt-engineering", "context", "developer-tools"],
+  "keywords": ["dsh", "dsh-plugin", "agents-md", "claude-md", "lint", "prompt-engineering", "context", "developer-tools","规则文件","AGENTS.md","提示词"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
